@@ -1,0 +1,43 @@
+name: 'AutoChangelog'
+description: 'Generate beautiful changelogs from git history. Conventional Commits aware.'
+author: 'jcrewfare'
+branding:
+  icon: 'file-text'
+  color: 'blue'
+
+inputs:
+  from:
+    description: 'Start ref (default: latest tag)'
+    required: false
+  to:
+    description: 'End ref (default: HEAD)'
+    required: false
+    default: 'HEAD'
+  version:
+    description: 'Version string for heading'
+    required: false
+  repo-url:
+    description: 'Repository URL for commit links (auto-detected from GitHub)'
+    required: false
+  output:
+    description: 'Output file path'
+    required: false
+    default: 'CHANGELOG.md'
+  format:
+    description: 'Output format: markdown or json'
+    required: false
+    default: 'markdown'
+  all:
+    description: 'Generate full changelog from all tags'
+    required: false
+    default: 'false'
+
+outputs:
+  changelog:
+    description: 'Generated changelog content'
+  suggested-bump:
+    description: 'Suggested version bump (major/minor/patch)'
+
+runs:
+  using: 'node20'
+  main: 'src/action.js'

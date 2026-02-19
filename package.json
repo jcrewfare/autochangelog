@@ -1,0 +1,23 @@
+{
+  "name": "autochangelog",
+  "version": "1.0.0",
+  "description": "Generate beautiful changelogs from your git history. Conventional Commits aware, fully customizable.",
+  "main": "src/index.js",
+  "bin": {
+    "autochangelog": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": ["changelog", "git", "conventional-commits", "release", "semver", "github-action"],
+  "author": "jcrewfare",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jcrewfare/autochangelog"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "files": ["bin/", "src/", "templates/", "action.yml", "README.md", "LICENSE"]
+}
